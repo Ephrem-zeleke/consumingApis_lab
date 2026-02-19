@@ -70,12 +70,15 @@ if "list" not in weather_data:
 
 # Print Forecast
 
-
+# i used chatgpt to make the output looks more professional
+#formatting to make the output in the table form
 unit_symbol = "°C" if UNITS == "metric" else "°F"
+wind_unit = "m/s" if UNITS == "metric" else "mph"
 local_tz = ZoneInfo(TIMEZONE)
 
 print("\n5-Day Weather Forecast for Minneapolis\n")
-print("-" * 60)
+print(f"{'Date':<12} {'Time':<8} {'Weather':<20} {'Wind':<8}")
+print("-" * 65)
 
 for entry in weather_data["list"]:
     try:
@@ -87,11 +90,15 @@ for entry in weather_data["list"]:
         # Convert UTC timestamp to Minneapolis time
         dt_local = datetime.fromtimestamp(timestamp, tz=local_tz)
 
-        print(f"Time: {dt_local}")
-        print(f"Temperature: {temp}{unit_symbol}")
-        print(f"Weather: {description.capitalize()}")
-        print(f"Wind Speed: {wind_speed} m/s")
-        print("-" * 60)
+        date_str = dt_local.strftime("%Y-%m-%d")
+        time_str = dt_local.strftime("%I:%M:%p")
+
+        print(f"{date_str:<12} {time_str:<8}"
+              f"{str(round(temp)) + unit_symbol:<8}"
+              f"{description.title():<20}"
+              f"{str(round(wind_speed)) + '' + wind_unit:<8}")
+
+
 
     except (KeyError, IndexError) as e:
         logging.warning(f"Missing data in forecast entry: {e}")
