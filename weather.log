@@ -1,0 +1,16 @@
+2026-02-18 14:50:03,611 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 14:51:13,047 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 14:51:24,904 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 14:58:38,290 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 14:59:16,373 - INFO - Requesting weather data from OpenWeather API.
+2026-02-18 14:59:16,570 - ERROR - Request failed: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/forecast?lat=44.97&lon=-93.26&units=metric&appid=your_actual_api_key_here
+2026-02-18 15:01:12,870 - INFO - Requesting weather data from OpenWeather API.
+2026-02-18 15:01:13,057 - ERROR - Request failed: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/forecast?lat=44.97&lon=-93.26&units=metric&appid=os.environ%5BWEATHER_KEY%5D
+2026-02-18 15:02:16,827 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 15:11:11,610 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 15:21:03,387 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 21:44:16,318 - ERROR - Environment variable WEATHER_KEY not set.
+2026-02-18 21:52:38,262 - INFO - Requesting weather data from OpenWeather API.
+2026-02-18 21:52:38,499 - INFO - Forecast displayed successfully.
+2026-02-18 22:12:26,105 - INFO - Requesting weather data from OpenWeather API.
+2026-02-18 22:12:26,331 - INFO - Forecast displayed successfully.
